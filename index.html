@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tailwind Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="navbar container flex justify-between items-center">
+        <div class="logo text-center">
+            <h1 class="text-3xl font-bold">Muhammad Sohail</h1>
+            <p>Frontend Developer</p>
+        </div>
+        <div class="list">
+            <ul id="navList" class="flex justify-around items-center gap-10">
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+            <div class="line-clamp-3" id="menuIcon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </div>
+
+    <section class="section-1" id="home">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-center gap-1 items-center">
+                <div class="text">
+                    <h5 class="hello text-2xl">Hello i am</h5>
+                    <h1 class="text-5xl">Muhammad Sohail <br> <span class="text-blue-700">Frontend Web Developer</span> </h1>
+                    <p class="text-1xl">Frontend web developer based in Pakistan. I turn designs into clean, responsive interfaces using HTML, Tailwind, and React — with an eye for detail and performance.</p>
+                    <div>
+                        <a href="#projects"><button class="btn"> View Projects</button></a>
+                        <a href="#contact"><button class="btn-c">Contact Me</button></a>
+                    </div>
+                </div>
+                <div class="image">
+                    <div class="image-1">
+                        <img src="WhatsApp Image 2026-08-13 at 17.00.55.jpeg" alt="">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- section-2 -->
+    <section class="section-2" id="about">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-center gap-1 items-center">
+                <div class="image">
+                    <div class="image-2">
+                        <img src="glenn-carstens-peters-npxXWgQ33ZQ-unsplash.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="text">
+                    <h3 class="text-3xl text-blue-500">About Me</h3>
+                    <h2 class="text-2xl">A developer who enjoys turning <br> ideas into working interfaces.</h2>
+                    <p class="textpara">I'm <b>Muhammad Sohail </b> , a frontend web developer focused on writing clean, readable code and building interfaces that feel simple to use. I started with the fundamentals in 2023 and have since worked through responsive layout
+                        systems, component-based design with React, and version control workflows with Git. <br> I care about the details that separate a working page from a polished one — spacing, responsiveness across devices, and code that's easy for
+                        the next developer to read.</p>
+                    <div class="stats-container flex justify-center items-center gap-3">
+                        <div class="box box-1 flex justify-center items-center flex-col">
+                            <div class="count">
+                                <h1 class="text-5xl">10+</h1>
+                            </div>
+                            <p>Projects Builts</p>
+                        </div>
+                        <div class="box box-2 flex justify-center items-center flex-col">
+                            <div class="count">
+                                <h1 class="text-5xl">6+</h1>
+                            </div>
+                            <p>Technologies</p>
+                        </div>
+                        <div class="box box-3 flex justify-center items-center flex-col">
+                            <div class="count">
+                                <h1 class="text-5xl">2026</h1>
+                            </div>
+                            <p>Building Since 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-3" id="skills">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-items-start flex-col gap-1 items-start">
+                <div class="skills">
+                    <h5 class="text-2xl">MY SKILLS</h5>
+                    <h3 class="text-3xl text-green-500">Technologies I work With</h3>
+                    <p class="techp">Core tools I use to design, build, and ship interfaces.</p>
+                </div>
+                <div class="skill-pics">
+                    <div class="skill-box">
+                        <div class="pic">
+                            <img src="download (4).png" alt="">
+                        </div>
+                        <div class="skill-name">
+                            HTML5
+                        </div>
+                        <p class="desc">Semantic markup</p>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <img src="download (3).png" alt="">
+                        </div>
+                        <div class="skill-name">
+                            CSS
+                        </div>
+                        <p class="desc">Layout & animation</p>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <img src="download (1).png" alt="">
+                        </div>
+                        <div class="skill-name">
+                            JAVASCRIPT
+                        </div>
+                        <p class="desc">DOM & logic</p>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <img src="images (1).jpg" alt="">
+                        </div>
+                        <div class="skill-name">
+                            BOOTSTRAP
+                        </div>
+                        <p class="desc">Rapid UI kits</p>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <img src="download (1).jpg" alt="">
+                        </div>
+                        <div class="skill-name">
+                            TAILWIND
+                        </div>
+                        <p class="desc">Utility-first CSS</p>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <img src="download (2).png" alt="">
+                        </div>
+                        <div class="skill-name">
+                            GIT & GITHUB
+                        </div>
+                        <p class="desc">Version control</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-4" id="services">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-items-start flex-col gap-1 items-start">
+                <div class="skills">
+                    <h5 class="text-2xl">WHAT I DO</h5>
+                    <h3 class="text-3xl text-green-500">Services I offer</h3>
+                </div>
+                <div class="skill-pics">
+                    <div class="skill-box">
+                        <div class="pic">
+                            <i class="fa-solid fa-laptop fa-3x"></i>
+                        </div>
+                        <div class="skill-name">
+                            <h4 class="text-2xl">Responsive Website</h4>
+                            <p class="techp">Building sites that adapt cleanly across mobile, tablet, and desktop — tested on real breakpoints, not just resized browser windows.</p>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <i class="fa-solid fa-code  fa-3x"></i>
+                        </div>
+                        <div class="skill-name">
+                            <h4 class="text-2xl">Frontend Developer</h4>
+                            <p class="techp">Clean, maintainable frontend code using modern best practices and component-based structure.</p>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <i class="fa-brands fa-react fa-3x"></i>
+                        </div>
+                        <div class="skill-name">
+                            <h4 class="text-2xl">Tailwind Development </h4>
+                            <p class="techp">Fast, consistent UI development using utility-first and component-based CSS frameworks.</p>
+                        </div>
+                    </div>
+                    <div class="skill-box">
+                        <div class="pic">
+                            <i class="fa-solid fa-paintbrush fa-3x"></i>
+                        </div>
+                        <div class="skill-name">
+                            <h4 class="text-2xl">UI/UX Implementation</h4>
+                            <p class="techp">Converting Figma or design mockups into pixel-accurate, functioning interfaces.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-5" id="projects">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-items-start flex-col gap-1 items-start">
+                <div class="skills">
+                    <h5 class="text-2xl">My PROJECTS</h5>
+                    <h3 class="text-3xl text-green-500">Some of my recent work</h3>
+                </div>
+                <div class="project-pics">
+                    <div class="project-box">
+                        <div class="img-div">
+                            <img src="photo-1664455340023-214c33a9d0bd.avif" alt="">
+                        </div>
+                        <div class="text-div">
+                            <h4 class="text-2xl">E-Commerce Website</h4>
+                            <p class="techp">A responsive storefront concept built with Tailwind CSS, featuring a product grid and cart layout.</p>
+                            <div>
+                                <button class="btn">LIVE DEMO</button>
+                                <button class="btn-c">GITHUB</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box">
+                        <div class="img-div">
+                            <img src="images (2).jpg" alt="">
+                        </div>
+                        <div class="text-div">
+                            <h4 class="text-2xl">Weather App</h4>
+                            <p class="techp">A weather lookup app pulling real-time conditions from a public API, with a responsive card UI.</p>
+                            <div>
+                                <button class="btn">LIVE DEMO</button>
+                                <button class="btn-c">GITHUB</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-box">
+                        <div class="img-div">
+                            <img src="images (3).jpg" alt="">
+                        </div>
+                        <div class="text-div">
+                            <h4 class="text-2xl">Job Finder website</h4>
+                            <p class="techp">A job search interface with filtering by role and qualification, built with a component-based layout.</p>
+                            <div>
+                                <button class="btn">LIVE DEMO</button>
+                                <button class="btn-c">GITHUB</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-6" id="experiences">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-items-start flex-col gap-1 items-start">
+                <div class="skills">
+                    <h5 class="text-2xl">My JOURNEY</h5>
+                    <h3 class="text-3xl text-green-500">Learning & Experiences</h3>
+                </div>
+                <div class="line">
+                    <div class="circle">
+                        2023
+                    </div>
+                    <h4 class="text-2xl">Started Website Development</h4>
+                    <p class="techp">Learned HTML , CSS and JavaScript fundamental</p>
+                </div>
+
+                <div class="line line-1">
+                    <div class="circle">
+                        2024
+                    </div>
+                    <h4 class="text-2xl">Frontend development</h4>
+                    <p class="techp">Focused on responsive design, using Tailwind and make projects.</p>
+                </div>
+
+                <div class="line line-2">
+                    <div class="circle">
+                        2025
+                    </div>
+                    <h4 class="text-2xl">React.js JOURNEY</h4>
+                    <p class="techp">started learning react.js and building real-world projects.</p>
+                </div>
+
+                <div class="line line-3">
+                    <div class="circle">
+                        2026
+                    </div>
+                    <h4 class="text-2xl">Building & Improving</h4>
+                    <p class="techp">Constructing to build projects, learn new technologies and improve skills</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section-7" id="contact">
+        <div class="about container" id="about">
+            <div class="about-section flex justify-center items-center gap-5 text-amber-50">
+                <div class="contact-1">
+                    <h5 class="text-2xl ">Get IN TOUCH</h5>
+                    <h3 class="text-3xl text-green-400">HAVE A PROJECT IN MIND</h3>
+                    <p>Let's work together and create something amazing.</p>
+                    <div class="email">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p>muhammadsohail4201s@gmail.com</p>
+                    </div>
+
+                    <div class="email">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>+923457724778</p>
+                    </div>
+
+                    <div class="email">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>Pakistan</p>
+                    </div>
+                </div>
+                <div class="contact-2">
+                    <input type="text" name="sendername" placeholder="enter your name" required>
+                    <input type="email" name="email" placeholder="enter your email" required>
+                    <textarea name="text" id="text" placeholder="enter message" required></textarea>
+                    <button class="btn" id="send">SEND </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
